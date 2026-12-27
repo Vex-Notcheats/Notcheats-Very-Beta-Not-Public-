@@ -6,7 +6,6 @@ Incredibly Beta, **SLIGHTLY vibe coded minecraft client**, going to become payed
 
 I don't know when I will be finished fully building Notcheats to good standards, but when I do decide so, I will say so and then I will spend around a day sending it to testers *(I'm saying this to sound proffesional, I'm just gonna wait a day to make it seem like im doing something useful with my life)* and then it will be released for public, completely free for 1.21.11+ for everyone with custom; launchers, gui's, menu's, etc. When officially released, it will become payed, prices may be (ranging from) £0.99 (Pounds, $1.27) - £5.00 ($6.40). *(Up to £10.00/$12.80 depending on how well the client comes out.)*.
 
-[![Donate](https://img.shields.io/badge/Donate-FF4F64?style=for-the-badge)](https://monzo.me/payment-link/ilggo5gnrtzcdig45ogjrskrcdghnoy)
 
 # How will I use Notcheats?
 
